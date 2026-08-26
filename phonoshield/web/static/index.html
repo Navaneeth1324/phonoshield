@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhonoShield — Real-Time Voice Deepfake & Biometric Defense</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <div class="brand-icon">Ψ</div>
+      <div class="brand-title">PHONOSHIELD</div>
+      <span class="brand-tag">ACOUSTIC FORENSICS v1.0</span>
+    </div>
+    <div class="controls">
+      <button class="btn-action" id="btnDemoHuman">👤 Test Human Voice</button>
+      <button class="btn-action" id="btnDemoFake">🤖 Test AI Clone</button>
+      <button class="btn-action" id="btnMic">🎙️ Live Mic Stream</button>
+    </div>
+  </header>
+
+  <!-- Main Grid -->
+  <main class="main-layout">
+    <!-- Left: Oscilloscope, Spectrogram & Lissajous Phase -->
+    <div class="scope-panel">
+      <div class="scope-header">
+        <span>Acoustic Waveform & Phase Decomposition</span>
+        <span>Sampling: 16.0 kHz // Latency: &lt; 30ms</span>
+      </div>
+
+      <div class="canvas-container">
+        <!-- Waveform Oscilloscope -->
+        <div class="canvas-box">
+          <span class="canvas-label">OSCILLOSCOPE WAVEFORM [VOLTS / TIME]</span>
+          <canvas id="waveCanvas"></canvas>
+        </div>
+
+        <!-- STFT Spectrogram -->
+        <div class="canvas-box">
+          <span class="canvas-label">STFT SPECTROGRAM [0 - 8000 Hz]</span>
+          <canvas id="specCanvas"></canvas>
+        </div>
+
+        <!-- Lissajous Phase Trajectory -->
+        <div class="canvas-box">
+          <span class="canvas-label">HARMONIC PHASE COUPLING (LISSAJOUS)</span>
+          <canvas id="phaseCanvas"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Verdict Gauge & Metric Breakdown -->
+    <div class="verdict-panel">
+      <div class="gauge-hero">
+        <div class="verdict-badge HUMAN" id="verdictBadge">✓ AUTHENTIC HUMAN PHONATION</div>
+        <div class="gauge-prob" id="probValue">8.4%</div>
+        <div class="gauge-subtext" id="confValue">Confidence: 96.4% (18.2ms latency)</div>
+      </div>
+
+      <!-- Metrics Breakdown -->
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <span class="metric-name">Laryngeal Jitter</span>
+          <span class="metric-val green" id="valJitter">1.28%</span>
+          <span style="font-size: 0.65rem; color: #64748b;">Human: 0.3% - 2.5%</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-name">Phase Cliff Rate</span>
+          <span class="metric-val green" id="valPhase">0.19</span>
+          <span style="font-size: 0.65rem; color: #64748b;">AI Cliff: &gt; 0.48</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-name">Bicoherence Index</span>
+          <span class="metric-val green" id="valBispec">0.45</span>
+          <span style="font-size: 0.65rem; color: #64748b;">Coupling: &gt; 0.20</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-name">High-Freq Rolloff</span>
+          <span class="metric-val green" id="valSpec">0.142</span>
+          <span style="font-size: 0.65rem; color: #64748b;">Decay: 0.03 - 0.25</span>
+        </div>
+      </div>
+
+      <!-- Forensic Diagnostics -->
+      <div>
+        <h4 style="font-size: 0.75rem; text-transform: uppercase; color: #94a3b8; margin-bottom: 8px; letter-spacing: 1px;">Forensic Anomaly Log</h4>
+        <div class="explanation-box" id="explanationText">
+          • Natural glottal pulse micro-perturbations detected.<br>
+          • Authentic non-linear vocal tract harmonic phase coupling present.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/static/visualizer.js"></script>
+</body>
+</html>
