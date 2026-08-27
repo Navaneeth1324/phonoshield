@@ -8,8 +8,7 @@ version = "1.0.0"
 description = "Real-Time Voice Deepfake & Biometric Defense Framework via Acoustic & Laryngeal Forensics"
 readme = "README.md"
 authors = [
-    { name = "Navaneeth", email = "Navaneeth1324@users.noreply.github.com" },
-    { name = "Ganavi Gowda", email = "ganavigowda8343-ctrl@users.noreply.github.com" }
+    { name = "Navaneeth", email = "Navaneeth1324@users.noreply.github.com" }
 ]
 license = { text = "MIT" }
 keywords = ["deepfake", "voice-cloning", "audio-forensics", "dsp", "ai-security", "stft", "bispectrum", "biometrics", "laryngeal"]

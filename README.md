@@ -143,10 +143,9 @@ phonoshield --file path/to/recording.wav
 
 ---
 
-## 👥 Authors & Contributors
+## 👤 Author
 
 - **Navaneeth** ([@Navaneeth1324](https://github.com/Navaneeth1324))
-- **Ganavi Gowda** ([@ganavigowda8343-ctrl](https://github.com/ganavigowda8343-ctrl))
 
 ---
 
