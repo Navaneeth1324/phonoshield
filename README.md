@@ -42,7 +42,7 @@ While synthetic voices sound perceptually authentic to human ears, **they violat
 
 ```mermaid
 flowchart TD
-    Audio[Input Speech Signal x[t]] --> Pre[Pre-Emphasis & 25ms STFT Windowing]
+    Audio["Input Speech Signal x(t)"] --> Pre["Pre-Emphasis & 25ms STFT Windowing"]
     
     subgraph Vectors ["Acoustic & Mathematical Forensic Pipeline"]
         Pre --> Jitter["1. Laryngeal Jitter & Shimmer (Autocorrelation F0)"]
@@ -56,8 +56,8 @@ flowchart TD
     Bispec --> QPCScore["Bicoherence Coupling Score S_bispec"]
     Spectral --> SpecScore["Spectral Regularity Score S_spectral"]
 
-    Liveness & NatPhase & QPCScore & SpecScore --> Fusion[Weighted Probabilistic Calibrator]
-    Fusion --> Verdict[Deepfake Probability & Forensic Diagnostics]
+    Liveness & NatPhase & QPCScore & SpecScore --> Fusion["Weighted Probabilistic Calibrator"]
+    Fusion --> Verdict["Deepfake Probability & Forensic Diagnostics"]
 ```
 
 ### 1. Laryngeal Micro-Perturbations (Jitter & Shimmer)
