@@ -1,5 +1,10 @@
 # 🎙️ PhonoShield (`phonoshield`)
 
+<p align="center">
+  <img src="assets/banner.jpg" alt="PhonoShield Banner" width="100%" />
+</p>
+
+
 <div align="center">
 
 ```
